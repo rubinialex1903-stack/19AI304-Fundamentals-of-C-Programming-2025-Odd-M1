@@ -26,7 +26,25 @@ To build a C program that prints integer, float,character, and string literals o
 ### Step 4: 
    Stop
 # Program:
+#include <stdio.h>
+
+int main()
+{
+    int age = 20
+    float height = 5.8f;
+    char name[] = "John";
+    printf("Integer Literal: %d\n", age);
+    printf("Float Literal: %.2f\n", height);
+    printf("Character Literal: %c\n", grade);
+    printf("String Literal: %s\n", name);
+    return 0;
+}
+
 # Output:
+Integer Literal: 20
+Float Literal: 5.80
+Character Literal: A
+String Literal: John
 # Result: 
 Thus, the program was implemented and executed successfully, and the required output was obtained.
 
@@ -57,7 +75,19 @@ Thus, the program was implemented and executed successfully, and the required ou
 ### Step 6:  
   Stop
 # Program:
+#include <stdio.h>
+// Macro constant
+#define PI 3.14
+int main()
+{
+    const int MAX = 100;
+    printf("Macro Constant PI = %.2f\n", PI);
+    printf("Constant Variable MAX = %d\n", MAX);
+    return 0;
+}
 # Output:
+Macro Constant PI = 3.14
+Constant Variable MAX = 100
 # Result: 
 Thus, the program was implemented and executed successfully, and the required output was obtained.
 
@@ -81,8 +111,28 @@ Thus, the program was implemented and executed successfully, and the required ou
 ### Step 5:    
    Stop
 # Program:
+#include <stdio.h>
+
+int main()
+{
+    int age = 20;
+    float height = 5.8f;
+    double salary = 25000.75;
+    char grade = 'A';
+    printf("Integer value: %d\n", age);
+    printf("Float value: %.2f\n", height);
+    printf("Double value: %.2lf\n", salary);
+    printf("Character value: %c\n", grade);
+    return 0;
+}
 # Output:
-# Result: 
+Integer value: 20
+Float value: 5.80
+Double value: 25000.75
+Character value: A
+# Result:
+Thus, the program was implemented and executed successfully, and the required output was obtained.
+
 
 # 19AI304-Fundamentals-of-C-Programming-2025-Odd
 # IAPR-1- Module 1 - FoC
@@ -120,7 +170,237 @@ Thus, the program was implemented and executed successfully, and the required ou
 ### Step 8:   
   Stop
 # Program:
+Log in
+Sign up for free
+Build a C program to demonstrate the usage of different types of literals: integer, float, character, and string.
+
+C Program to Demonstrate Different Types of Literals
+A literal in C is a fixed value written directly in a program. The following program demonstrates four types of literals: integer, float, character, and string.
+
+C Program
+
+c
+
+#include <stdio.h>
+
+int main()
+{
+    // Integer literal
+    int age = 20;
+
+    // Float literal
+    float height = 5.8f;
+
+    // Character literal
+    char grade = 'A';
+
+    // String literal
+    char name[] = "John";
+
+    // Display the values
+    printf("Integer Literal: %d\n", age);
+    printf("Float Literal: %.2f\n", height);
+    printf("Character Literal: %c\n", grade);
+    printf("String Literal: %s\n", name);
+
+    return 0;
+}
+Output
+
+text
+Integer Literal: 20
+Float Literal: 5.80
+Character Literal: A
+String Literal: John
+Explanation
+Integer Literal: Represents whole numbers without decimal points. Example: 20, 100, -5.
+
+Float Literal: Represents numbers with decimal points. Example: 5.8f, 3.14f.
+
+Character Literal: Represents a single character enclosed in single quotes. Example: 'A', 'b', '5'.
+
+String Literal: Represents a sequence of characters enclosed in double quotes. Example: "John", "Hello World".
+
+Conclusion
+This program demonstrates the four basic types of literals in C and shows how they are stored in variables and displayed using the printf() function.
+
+
+Build a C program to display the value of a macro constant and a constant variable.
+
+C Program to Display the Value of a Macro Constant and a Constant Variable
+C Program
+
+c
+
+#include <stdio.h>
+
+// Macro constant
+#define PI 3.14
+
+int main()
+{
+    // Constant variable
+    const int MAX = 100;
+
+    // Display the values
+    printf("Macro Constant PI = %.2f\n", PI);
+    printf("Constant Variable MAX = %d\n", MAX);
+
+    return 0;
+}
+Output
+
+text
+Macro Constant PI = 3.14
+Constant Variable MAX = 100
+Explanation
+Macro Constant:
+
+Defined using the #define preprocessor directive.
+
+Example: #define PI 3.14
+
+The value is substituted wherever PI appears in the program.
+
+Constant Variable:
+
+Declared using the const keyword.
+
+Example: const int MAX = 100;
+
+Its value cannot be modified after initialization.
+
+Conclusion
+This program demonstrates how to declare and display a macro constant using #define and a constant variable using the const keyword in C.
+
+
+Build a C program to demonstrate the use of different data types such as int, float, double, and char, and display their values using printf().
+
+C Program to Demonstrate Different Data Types
+C Program
+
+c
+
+#include <stdio.h>
+
+int main()
+{
+    // Declaration of different data types
+    int age = 20;
+    float height = 5.8f;
+    double salary = 25000.75;
+    char grade = 'A';
+
+    // Displaying the values using printf()
+    printf("Integer value: %d\n", age);
+    printf("Float value: %.2f\n", height);
+    printf("Double value: %.2lf\n", salary);
+    printf("Character value: %c\n", grade);
+
+    return 0;
+}
+Output
+
+text
+Integer value: 20
+Float value: 5.80
+Double value: 25000.75
+Character value: A
+Explanation
+int: Used to store whole numbers. Example: int age = 20;
+
+float: Used to store decimal numbers with single precision. Example: float height = 5.8f;
+
+double: Used to store decimal numbers with double precision. Example: double salary = 25000.75;
+
+char: Used to store a single character. Example: char grade = 'A';
+
+Format Specifiers Used
+Data Type
+
+Format Specifier
+
+int
+
+%d
+
+float
+
+%f
+
+double
+
+%lf
+
+char
+
+%c
+
+Conclusion
+This program demonstrates four basic C data types (int, float, double, and char) and displays their values using the printf() function.
+
+
+Log in for more personalized help with writing, rewriting, and translation.
+
+
+Log in
+
+Sign up for free
+Build a C program to perform arithmetic and bitwise operations on two integers entered by the user. The program should display: Arithmetic operations: addition, subtraction, multiplication, division, and remainder. Bitwise operations: AND, OR, XOR, left shift, right shift, and NOT.
+
+C Program to Perform Arithmetic and Bitwise Operations on Two Integers
+C Program
+
+c
+
+#include <stdio.h>
+
+int main()
+{
+    int a, b;
+    printf("Enter two integers: ");
+    scanf("%d %d", &a, &b);
+    printf("\n--- Arithmetic Operations ---\n");
+    printf("Addition = %d\n", a + b);
+    printf("Subtraction = %d\n", a - b);
+    printf("Multiplication = %d\n", a * b);
+    if (b != 0)
+    {
+        printf("Division = %d\n", a / b);
+        printf("Remainder = %d\n", a % b);
+    }
+    else
+    {
+        printf("Division and Remainder are not possible.\n");
+    }
+    printf("\n--- Bitwise Operations ---\n");
+    printf("AND (&) = %d\n", a & b);
+    printf("OR (|) = %d\n", a | b);
+    printf("XOR (^) = %d\n", a ^ b);
+    printf("Left Shift (a << 1) = %d\n", a << 1);
+    printf("Right Shift (a >> 1) = %d\n", a >> 1);
+    printf("NOT (~a) = %d\n", ~a);
+    printf("NOT (~b) = %d\n", ~b);
+    return 0;
+}
 # Output:
+Enter two integers: 10 5
+
+--- Arithmetic Operations ---
+Addition = 15
+Subtraction = 5
+Multiplication = 50
+Division = 2
+Remainder = 0
+
+--- Bitwise Operations ---
+AND (&) = 0
+OR (|) = 15
+XOR (^) = 15
+Left Shift (a << 1) = 20
+Right Shift (a >> 1) = 5
+NOT (~a) = -11
+NOT (~b) = -6
 # Result: 
 Thus, the program was implemented and executed successfully, and the required output was obtained.
 
@@ -165,8 +445,26 @@ Thus, the program was implemented and executed successfully, and the required ou
 ### Step 8:   
   Stop
 # Program:
+#include <stdio.h>
+
+int main()
+{
+    char ch;
+    printf("Enter a character: ");
+    scanf("%c", &ch);
+    (ch >= '0' && ch <= '9') ?
+    printf("%c is a Digit\n", ch) :
+    ((ch >= 'A' && ch <= 'Z') ||
+     (ch >= 'a' && ch <= 'z')) ?
+     ((ch == 'a' || ch == 'e' || ch == 'i' ||
+          ch == 'o' || ch == 'u' || ch == 'A' ||
+          ch == 'E' || ch == 'I' || ch == 'O' ||
+          ch == 'U') ?
+            printf("%c is a Vowel\n", ch) :
+            printf("%c is a Consonant\n", ch)) :
+            printf("%c is a Special Symbol\n", ch);
+            return 0;
+}
 # Output:
-# Result: 
-Thus, the program was implemented and executed successfully, and the required output was obtained.
-
-
+Enter a character: A
+A is a Vowel

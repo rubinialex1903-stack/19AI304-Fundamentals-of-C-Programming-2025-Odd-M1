@@ -1,10 +1,10 @@
-# 19AI304-Fundamentals-of-C-Programming-2025-Odd-M1
+/# 19AI304-Fundamentals-of-C-Programming-2025-Odd-M1
 # IAPR-1- Module 1 - FoC
 ## 1. Implementation of basic C programs using Literals,Consonants, Variables, Data types.
 ## 2. Implementation of different categories of operators.
 # Ex.No:1
   Build a C program to demonstrate the usage of different types of literals: integer, float, character, and string.  
-# Date : 
+/# Date : 07/09/2026
 # Aim:
 To build a C program that prints integer, float,character, and string literals on the console using the printf() function.
 # Algorithm:
@@ -53,7 +53,7 @@ Thus, the program was implemented and executed successfully, and the required ou
 # IAPR-1- Module 1 - FoC
 # Ex.No:2
   Build a C program to display the value of a macro constant and a constant variable.
-# Date : 
+# Date : 07/09/2026
 # Aim:
   To build a C program that demonstrates the use of macro constants and constant variables.
 # Algorithm:
@@ -96,7 +96,7 @@ Thus, the program was implemented and executed successfully, and the required ou
 # IAPR-1- Module 1 - FoC
 # Ex.No:3
   Build a C program to demonstrate the use of different data types such as int, float, double, and char, and display their values using printf().
-# Date : 
+# Date : 07/09/2026
 # Aim:
   To build a C program that declares variables of various data types—integer, float, double, and character—initializes them, and prints their values on the screen.
 # Algorithm:
@@ -138,7 +138,7 @@ Thus, the program was implemented and executed successfully, and the required ou
 # IAPR-1- Module 1 - FoC
 # Ex.No:4
   Build a C program to perform arithmetic and bitwise operations on two integers entered by the user. The program should display: Arithmetic operations: addition, subtraction, multiplication, division, and remainder. Bitwise operations: AND, OR, XOR, left shift, right shift, and NOT.
-# Date : 
+# Date : 07/09/2026
 # Aim:
   To build a C program that takes two integers as input and demonstrates the arithmetic and bitwise operations, displaying the results of each operation.
 # Algorithm:
@@ -185,24 +185,14 @@ c
 
 int main()
 {
-    // Integer literal
     int age = 20;
-
-    // Float literal
     float height = 5.8f;
-
-    // Character literal
     char grade = 'A';
-
-    // String literal
     char name[] = "John";
-
-    // Display the values
     printf("Integer Literal: %d\n", age);
     printf("Float Literal: %.2f\n", height);
     printf("Character Literal: %c\n", grade);
     printf("String Literal: %s\n", name);
-
     return 0;
 }
 Output
@@ -234,19 +224,15 @@ c
 
 #include <stdio.h>
 
-// Macro constant
+
 #define PI 3.14
 
 int main()
 {
-    // Constant variable
-    const int MAX = 100;
-
-    // Display the values
-    printf("Macro Constant PI = %.2f\n", PI);
+  const int MAX = 100;
+   printf("Macro Constant PI = %.2f\n", PI);
     printf("Constant Variable MAX = %d\n", MAX);
-
-    return 0;
+   return 0;
 }
 Output
 
@@ -285,19 +271,15 @@ c
 
 int main()
 {
-    // Declaration of different data types
     int age = 20;
     float height = 5.8f;
     double salary = 25000.75;
     char grade = 'A';
-
-    // Displaying the values using printf()
     printf("Integer value: %d\n", age);
     printf("Float value: %.2f\n", height);
     printf("Double value: %.2lf\n", salary);
     printf("Character value: %c\n", grade);
-
-    return 0;
+   return 0;
 }
 Output
 
@@ -409,7 +391,7 @@ Thus, the program was implemented and executed successfully, and the required ou
 # IAPR-1- Module 1 - FoC
 # Ex.No:5
   Develop a C program to check whether a given character is a vowel, consonant, digit, or special symbol using the ternary operator.
-# Date : 
+# Date : 07/09/26
 # Aim:
   To develop and implement a C program that classifies a character as a vowel, consonant, digit, or special symbol using the ternary operator.
 # Algorithm:
